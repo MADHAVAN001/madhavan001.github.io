@@ -64,6 +64,7 @@ Madhavan Seshadri is an Engineering Manager in Machine Learning at Bloomberg in 
 - US 11,237,013: Machine-learning-based traffic prediction. Visa, granted, Feb 2022.
 - US 10,861,034: Augmented reality based gamification for location-based man-machine interactions. Visa, granted, Dec 2020.
 - US 10,473,478: Machine-learning-based traffic prediction. Visa, granted, Nov 2019.
+- EP 3610226 B1: European patent. Visa, granted.
 
 ## Peer review
 
@@ -80,6 +81,7 @@ Madhavan Seshadri is an Engineering Manager in Machine Learning at Bloomberg in 
 
 ## Recognition
 
+- Visa DPD Inventor’s Club (2019), for filing three patents
 - IROS 2022 best paper finalist, mobile manipulation
 - Team’s work: Bloomberg Tax AI Assistant won a 2025 CPA Practice Advisor Technology Innovation Award
 
