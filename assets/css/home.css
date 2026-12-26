@@ -29,3 +29,9 @@
 @media (max-width: 900px) {
   .tile, .tile-wide { grid-column: 1 / -1; }
 }
+
+.service-list { list-style: none; padding: 0; color: var(--ink-secondary); }
+.service-list li { padding: 12px 0; border-top: 1px solid rgba(128, 128, 128, 0.25); }
+.service-list strong { color: var(--ink); }
+.service-list a { color: inherit; text-decoration: underline; text-underline-offset: 2px; }
+#service .tile { background: var(--bg-subtle); }
