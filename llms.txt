@@ -1,0 +1,10 @@
+# Madhavan Seshadri
+
+> Madhavan Seshadri is an Engineering Manager in Machine Learning at Bloomberg in New York, leading AI teams across Bloomberg Law, Tax, and Government. Research areas: neuro-symbolic legal reasoning, LLM safety and evaluation, and large-scale retrieval.
+
+## Pages
+
+- [Full profile in Markdown](https://madhavan001.github.io/about.md): experience, education, publications, patents, service
+- [Home](https://madhavan001.github.io/)
+- [About](https://madhavan001.github.io/about/)
+- [Writing archive](https://madhavan001.github.io/writing/index.html): Google Summer of Code 2017 engineering logs
