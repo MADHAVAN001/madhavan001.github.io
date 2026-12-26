@@ -23,6 +23,7 @@
     })();
   </script>
   <link rel="stylesheet" href="assets/css/style.css" />
+  <link rel="stylesheet" href="assets/css/home.css" />
 </head>
 <body>
   <!-- Sticky Frosted Navigation -->
@@ -78,33 +79,36 @@
     <!-- Hero -->
     <section class="hero">
       <div class="container">
-        <div class="hero-portrait-wrap">
-          <img class="hero-portrait" src="assets/img/portrait.jpg" alt="Portrait of Madhavan Seshadri" width="224" height="224" />
-        </div>
-        <p class="hero-eyebrow">Engineering Manager, Machine Learning &middot; Bloomberg &middot; New York</p>
-        <h1 class="hero-title">Building trustworthy AI systems at scale.</h1>
-        <p class="hero-subtitle">
-          I lead machine learning teams across Bloomberg Law, Tax, and Government — turning neuro-symbolic reasoning, LLM safety, and large-scale retrieval into production products professionals rely on.
-        </p>
+        <p class="hero-eyebrow">Engineering Manager, Machine Learning &middot; Bloomberg</p>
+        <h1 class="hero-title">Madhavan Seshadri</h1>
+        <p class="hero-tagline">Building trustworthy AI systems at scale.</p>
         <div class="hero-cta-row">
           <a href="#research" class="btn-primary">Explore Research</a>
           <a href="#contact" class="link-chevron">Get in touch</a>
         </div>
+        <img class="hero-portrait" src="assets/img/portrait.jpg" alt="Portrait of Madhavan Seshadri" width="600" height="600" />
+        <p class="hero-subtitle">
+          I lead machine learning teams across Bloomberg Law, Tax, and Government &mdash; turning neuro-symbolic reasoning, LLM safety, and large-scale retrieval into production products professionals rely on.
+        </p>
       </div>
     </section>
 
-    <!-- Focus Spotlight 1: Neuro-Symbolic Legal AI -->
+    <!-- Focus -->
     <section class="band band-subtle" id="focus">
       <div class="container">
-        <div class="spotlight-grid reveal">
-          <div class="spotlight-copy">
+        <div class="section-header reveal">
+          <p class="section-eyebrow">Focus</p>
+          <h2 class="section-title">What I work on.</h2>
+        </div>
+
+        <div class="bento reveal">
+          <article class="tile tile-wide tile-ink">
             <p class="section-eyebrow">Featured Research Direction</p>
             <h3>Neuro-symbolic reasoning for high-stakes domains.</h3>
             <p>
               In law and tax, fluent text is never enough — conclusions must be grounded, verifiable, and resilient under rule changes. My recent collaborations combine LLM perception with symbolic inference, event knowledge graphs, and contamination-aware evaluation.
             </p>
             <a href="#research" class="link-chevron">View 2026 publications</a>
-
             <ul class="spotlight-highlights">
               <li>
                 <span class="hl-key">PercepLog-0</span>
@@ -119,32 +123,14 @@
                 <span class="hl-val">SURGeLLM @ ACL 2026</span>
               </li>
             </ul>
-          </div>
-
-          <div class="spotlight-media">
-            <img class="img-light" src="assets/img/reasoning-light.jpg" alt="Frosted glass prisms and titanium nodes symbolizing structured neuro-symbolic reasoning" loading="lazy" />
-            <img class="img-dark" src="assets/img/reasoning-dark.jpg" alt="Smoked obsidian glass prisms and space-black titanium nodes symbolizing structured neuro-symbolic reasoning" loading="lazy" />
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- Focus Spotlight 2: Safety, Evaluation & Three Pillars -->
-    <section class="band">
-      <div class="container">
-        <div class="spotlight-grid is-reversed reveal">
-          <div class="spotlight-media">
-            <img src="assets/img/safety-optics.jpg" alt="Precision-milled optical lenses and brushed aluminum ring symbolizing rigorous evaluation and clarity" loading="lazy" />
-          </div>
-
-          <div class="spotlight-copy">
+          </article>
+          <article class="tile tile-wide">
             <p class="section-eyebrow">Safety &amp; Evaluation</p>
             <h3>Shipping generative AI with statistical rigor.</h3>
             <p>
               Before an AI assistant reaches legal or tax practitioners, it needs clear threat models and repeatable measurement. I established dedicated AI safety and evaluation workstreams — pairing red-teaming taxonomies with LLM-as-a-Judge methods calibrated for skewed real-world distributions.
             </p>
             <a href="https://arxiv.org/abs/2509.12382" target="_blank" rel="noopener" class="link-chevron">Read LLM-as-a-Judge paper</a>
-
             <ul class="spotlight-highlights">
               <li>
                 <span class="hl-key">Red-Teaming Threat Model</span>
@@ -159,25 +145,19 @@
                 <span class="hl-val">+15% nDCG / MRR</span>
               </li>
             </ul>
-          </div>
-        </div>
-
-        <div class="pillars-grid reveal" style="margin-top: clamp(56px, 7vw, 88px);">
-          <div class="pillar">
-            <div class="pillar-index">01</div>
+          </article>
+          <article class="tile ">
             <h3>Applied GenAI &amp; Search</h3>
             <p>Leading wide releases of Bloomberg’s Law &amp; Tax AI Assistant, deep-research multi-agent workflows, query planning, hybrid retrieval, and cross-encoder re-ranking over statutes and regulations.</p>
-          </div>
-          <div class="pillar">
-            <div class="pillar-index">02</div>
+          </article>
+          <article class="tile ">
             <h3>Organization &amp; Strategy</h3>
             <p>Managing 3 teams (~20 engineers) through tech leads, founding BGOV’s first ML team from zero, and driving external academic partnerships via Visiting Scholars, Capstones, and AI Symposia.</p>
-          </div>
-          <div class="pillar">
-            <div class="pillar-index">03</div>
+          </article>
+          <article class="tile ">
             <h3>Distributed Systems</h3>
             <p>Spark pipelines at 200M+ legal filings, Visa pub-sub transaction systems at 400M daily events, Apache Flume telemetry at 40k logs/sec, and asynchronous CUDA/HPX runtime programming.</p>
-          </div>
+          </article>
         </div>
       </div>
     </section>
