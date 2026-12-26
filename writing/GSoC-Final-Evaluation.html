@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>GSoC Final Evaluation — Madhavan Seshadri</title>
+  <meta name="description" content="Following are my list of contributions during the GSoC period. HPXCL Repo Link: https://github.com/STEllAR-GROUP/hpxcl List of Pull Requests:…" />
+  <link rel="icon" type="image/svg+xml" href="../assets/img/favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <script>
+    (function () {
+      try {
+        var t = localStorage.getItem("ms-theme");
+        if (t === "dark" || t === "light") document.documentElement.setAttribute("data-theme", t);
+      } catch (e) {}
+    })();
+  </script>
+  <link rel="stylesheet" href="../assets/css/style.css" />
+</head>
+<body>
+  <header class="site-nav is-scrolled" id="site-nav">
+    <div class="nav-inner">
+      <a href="../index.html" class="nav-brand">Madhavan Seshadri</a>
+      <nav aria-label="Primary navigation">
+        <ul class="nav-links">
+          <li><a href="../index.html#research">Research</a></li>
+          <li><a href="../index.html#experience">Experience</a></li>
+          <li><a href="../index.html#patents">Patents</a></li>
+          <li><a href="index.html" class="is-active">Archive</a></li>
+        </ul>
+      </nav>
+      <div class="nav-actions">
+        <button class="icon-btn" id="theme-toggle" type="button" aria-label="Switch to dark mode" title="Switch to dark mode">
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
+          </svg>
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"/>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="article-wrap">
+    <div class="container-narrow">
+      
+      <a href="index.html" class="article-back">&lsaquo; Back to Writing Archive</a>
+      <p class="article-date">August 27, 2017 &middot; GSoC 2017 &middot; STE||AR Group</p>
+      <h1 class="article-title">GSoC Final Evaluation</h1>
+      <article class="prose"><p>Following are my list of contributions during the GSoC period.</p>
+<p>HPXCL Repo Link: <a href="https://github.com/STEllAR-GROUP/hpxcl" target="_blank" rel="noopener">https://github.com/STEllAR-GROUP/hpxcl</a></p>
+<p>List of Pull Requests: <a href="https://github.com/STEllAR-GROUP/hpxcl/pulls?utf8=%E2%9C%93&amp;q=is%3Apr%20author%3AMADHAVAN001%20" target="_blank" rel="noopener">https://github.com/STEllAR-GROUP/hpxcl/pulls?utf8=%E2%9C%93&amp;q=is%3Apr%20author%3AMADHAVAN001%20</a></p>
+<p>List of Issues: <a href="https://github.com/STEllAR-GROUP/hpxcl/issues?utf8=%E2%9C%93&amp;q=is%3Aissue%20author%3AMADHAVAN001%20" target="_blank" rel="noopener">https://github.com/STEllAR-GROUP/hpxcl/issues?utf8=%E2%9C%93&amp;q=is%3Aissue%20author%3AMADHAVAN001%20</a></p>
+<h3>Mandelbrot Example in HPXCL CUDA</h3>
+<p><strong>Pull Request:</strong> <a href="https://github.com/STEllAR-GROUP/hpxcl/pull/54" target="_blank" rel="noopener">https://github.com/STEllAR-GROUP/hpxcl/pull/54</a></p>
+<p><strong>Blog Post:</strong> <a href="https://madhavan001.github.io/Mandelbrot-hpxcl-example/" target="_blank" rel="noopener">https://madhavan001.github.io/Mandelbrot-hpxcl-example/</a></p>
+<p>The Mandelbrot example existed previously in HPXCL OPENCL but was missing in HPXCL CUDA. This PR aimed to bring the HPXCL CUDA version examples in parallel with the OPENCL version. The main implementation is to take width, height of the image as input and output the .png of the calculated Mandelbrot set example.</p>
+<p><strong>Result Image:</strong></p>
+<p><img src="https://raw.githubusercontent.com/MADHAVAN001/madhavan001.github.io/master/images/mandelbrot.png" alt="Mandelbrot" loading="lazy"></p>
+<h3>Event Based Code Profiling of Mandelbrot HPXCL CUDA</h3>
+<p><strong>Branch:</strong> <a href="https://github.com/STEllAR-GROUP/hpxcl/tree/mandelbrot_events" target="_blank" rel="noopener">https://github.com/STEllAR-GROUP/hpxcl/tree/mandelbrot_events</a></p>
+<p><strong>Comparative Difference:</strong> <a href="https://github.com/STEllAR-GROUP/hpxcl/compare/mandelbrot_events?expand=1" target="_blank" rel="noopener">https://github.com/STEllAR-GROUP/hpxcl/compare/mandelbrot_events?expand=1</a></p>
+<p><strong>Blog Post:</strong> <a href="https://madhavan001.github.io/Performance-Metrics-events/" target="_blank" rel="noopener">https://madhavan001.github.io/Performance-Metrics-events/</a></p>
+<p><strong>Work only for analytical purpose. Will not be merged!</strong></p>
+<p>This branch of the code was aimed at profiling the performance of the Mandelbrot Set example using event based profiling mechanism used in CUDA. The code is written in Native CUDA and is aimed only for profiling purposes. The branch was decided not to be merged with master as it doesn’t provide core functionality usable for the users.</p>
+<p>The above piece of code was also used to understand more about the usage of event based mechanism in synchronization of streams and profiling of kernels, allowing us to understand more about the nature of events in comparison with Native OpenCL.</p>
+<h3>Surveying Benchmarks for code profiling and comparison</h3>
+<p><strong>Issue:</strong> <a href="https://github.com/STEllAR-GROUP/hpxcl/issues/44" target="_blank" rel="noopener">https://github.com/STEllAR-GROUP/hpxcl/issues/44</a></p>
+<p><strong>Blog Post:</strong> <a href="https://madhavan001.github.io/Benchmarks-accelerator-devices/" target="_blank" rel="noopener">https://madhavan001.github.io/Benchmarks-accelerator-devices/</a></p>
+<p>This task was aimed at surveying various benchmarks available for profiling HPC systems and testing their usability in effectively profiling HPXCL CUDA, HPXCL OpenCL and their native versions in CUDA and OpenCL. The benchmarks were thoroughly understood and studied for their applicability in testing the various nuances of the application developed.</p>
+<p>After the study, the following benchmarks were chosen for implementation:</p>
+<ol>
+<li>1.	Dense Matrix Multiplication problem. (DGEMM)</li>
+<li>2.	Dense Matrix Transpose (Intel PRK)</li>
+<li>3.	Sparse Matrix Vector Product (Intel PRK)</li>
+<li>4.	Stencil (Intel PRK)</li>
+</ol>
+<h3>Single Stream Version of HPXCL CUDA</h3>
+<p><strong>Pull Request:</strong> <a href="https://github.com/STEllAR-GROUP/hpxcl/pull/57" target="_blank" rel="noopener">https://github.com/STEllAR-GROUP/hpxcl/pull/57</a></p>
+<p>This PR is aimed at delivering the user an option of queuing the data transfer from host to device/device to host using the default stream (CUDA stream 0). Usually, the data transfer mechanism happens by creating an individual stream for each data transfer which incurs additional overhead in stream management (Creation/Synchronization/Deletion). This gives the user an option to bypass this overhead.</p>
+<p>For large data transfers, it is still advisable to use multiple streams.</p>
+<p>Plots (Minor performance gains for low values of n: More effective on average or for kernels which require less data transfer):</p>
+<p><strong>Stencil Single Stream Comparison</strong></p>
+<p><img src="https://raw.githubusercontent.com/MADHAVAN001/madhavan001.github.io/master/images/Stencil.png" alt="Stencil Performance" loading="lazy"></p>
+<h3>Dense Matrix Multiplication benchmark for HPXCL</h3>
+<p><strong>Pull Request:</strong>  <a href="https://github.com/STEllAR-GROUP/hpxcl/pull/67" target="_blank" rel="noopener">https://github.com/STEllAR-GROUP/hpxcl/pull/67</a></p>
+<p>This PR is aimed at implementing the Dense Matrix Multiplication benchmark in HPXCL. Four versions of the algorithm were implemented, namely for the Naïve OpenCL, Naïve CUDA, HPXCL OpenCL and HPXCL CUDA. This is done to understand the bottlenecks of the current system and implement any potential optimizations for the system.</p>
+<p>Single Stream Version:</p>
+<p><img src="https://raw.githubusercontent.com/MADHAVAN001/madhavan001.github.io/master/images/dgemm2.png" alt="Single Stream DGEMM" loading="lazy"></p>
+<p>Multiple Stream Version:</p>
+<p><img src="https://raw.githubusercontent.com/MADHAVAN001/madhavan001.github.io/master/images/dgemm.png" alt="Multiple Stream Version DGEMM" loading="lazy"></p>
+<h3>Sparse Matrix Vector Product Benchmark</h3>
+<p><strong>Pull Request:</strong> <a href="https://github.com/STEllAR-GROUP/hpxcl/pull/69" target="_blank" rel="noopener">https://github.com/STEllAR-GROUP/hpxcl/pull/69</a></p>
+<p>This PR is aimed at implementing the Sparse Matrix Vector Multiplication benchmark in HPXCL. Four versions of the algorithm were implemented, namely for the Naïve OpenCL, Naïve CUDA, HPXCL OpenCL and HPXCL CUDA. This is done to understand the bottlenecks of the current system and implement any potential optimizations for the system.</p>
+<p>Multiple Stream Version:</p>
+<p><img src="https://raw.githubusercontent.com/MADHAVAN001/madhavan001.github.io/master/images/smvp.png" alt="Multiple Stream Version SMVP" loading="lazy"></p>
+<h3>Implementing Benchmarks in OpenCL</h3>
+<p><strong>Pull Request:</strong> <a href="https://github.com/STEllAR-GROUP/hpxcl/pull/64" target="_blank" rel="noopener">https://github.com/STEllAR-GROUP/hpxcl/pull/64</a> and <a href="https://github.com/STEllAR-GROUP/hpxcl/pull/60" target="_blank" rel="noopener">https://github.com/STEllAR-GROUP/hpxcl/pull/60</a></p>
+<p><em>Branch has not been merged yet and is work in progress.</em></p>
+<p>The two PRs aimed at adding the OpenCL versions of Stencil, Partition and Stream benchmarks. The benchmarks were not available for the native OpenCL comparison. These PRs aim to help make meaningful comparisons for the future profiling of code. (Some more minor corrections have to be made before PR can be merged with master).</p>
+<h3>Tests for HPXCL CUDA</h3>
+<p><strong>Branch:</strong> <a href="https://github.com/STEllAR-GROUP/hpxcl/tree/cuda_tests" target="_blank" rel="noopener">https://github.com/STEllAR-GROUP/hpxcl/tree/cuda_tests</a></p>
+<p><strong>Comparative difference:</strong> <a href="https://github.com/STEllAR-GROUP/hpxcl/compare/cuda_tests?expand=1" target="_blank" rel="noopener">https://github.com/STEllAR-GROUP/hpxcl/compare/cuda_tests?expand=1</a></p>
+<p><em>Branch has not been merged yet and is work in progress.</em></p>
+<p>This branch is used for addition of tests for the HPXCL CUDA version. Tests need to be added to check the behaviour of the code in dynamic situations. Unit tests are written to test each individual component function.</p>
+<p>Following are the list of Unit tests added:</p>
+<ol>
+<li>1. Kernel</li>
+</ol>
+<p>Each of the following tests is aimed at program compilation and successful kernel execution of &#x27;Hello World&#x27; program if correct</p>
+<ul>
+<li>- Standard test for program compilation and build</li>
+<li>- Standard test for program compilation with arguments</li>
+<li>- Kernel compilation fail with invalid source name</li>
+<li>- Program compilation from Source File</li>
+<li>- Invalid Error detection</li>
+</ul>
+<ol>
+<li>2. Buffer</li>
+</ol>
+<p>Each of the following tests are aimed at successful buffer componenent executions.</p>
+<ul>
+<li>- Buffer Initialization Test</li>
+<li>- Buffer Write with no offset</li>
+<li>- Buffer Write with Offset</li>
+<li>- Multiple Concurrent Buffer Write</li>
+<li>- Buffer Read Test</li>
+<li>- Buffer Local Contnuity Test</li>
+</ul>
+<ol>
+<li>3. Initialization</li>
+</ol>
+<p>Aimed at testing if the intialization the devices in the test environment holds true.</p>
+<ol>
+<li>4. Device Test</li>
+</ol>
+<p>Tests to check proper device load from localities.</p>
+<ul>
+<li>- Load devices from all localities.</li>
+<li>- Load only local devices test.</li>
+<li>- Load only remote devices test.</li>
+</ul>
+<ol>
+<li>5. Info Test</li>
+</ol>
+<p>Test to check if valid device information can be obtained from the environment.</p>
+<h3>Scripts for generating graphs</h3>
+<p><strong>Pull Request:</strong> <a href="https://github.com/STEllAR-GROUP/hpxcl/pull/65" target="_blank" rel="noopener">https://github.com/STEllAR-GROUP/hpxcl/pull/65</a></p>
+<p>This PR is aimed at providing scripts for running and comparing different algorithms in Rostam. Currently developed for comparing Native CUDA and HPXCL CUDA application, but can be extended to adding HPXCL OpenCL and OpenCL versions of the code and comparing them in plots. Scripts written in python.</p>
+<h3>Work to be performed after GSoC</h3>
+<p>Following are the list of tasks to be performed as a continuation to the GSoC work.</p>
+<ol>
+<li>1. Additional Regression and Performance tests.</li>
+<li>2. Optimization to HPXCL OpenCL to improve performance to the benchmarks.</li>
+<li>3. Additional benchmark, namely Dense Matrix Transpose.</li>
+</ol>
+<p>All of this work will be summarized and extended as a Research paper, aimed to be submitted to a Conference.</p></article>
+
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>&copy; 2026 Madhavan Seshadri &middot; New York, NY</span>
+      <div class="footer-links">
+        <a href="../index.html">Home</a>
+        <a href="index.html">Writing Archive</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="../assets/js/main.js"></script>
+</body>
+</html>

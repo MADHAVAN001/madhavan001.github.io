@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>SSH into Rostam — Madhavan Seshadri</title>
+  <meta name="description" content="Today, in my first attempts to ssh into the Rostam Cluster hosted at LSU, was hit with a roadblock but in the process learnt quite a bit about the…" />
+  <link rel="icon" type="image/svg+xml" href="../assets/img/favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <script>
+    (function () {
+      try {
+        var t = localStorage.getItem("ms-theme");
+        if (t === "dark" || t === "light") document.documentElement.setAttribute("data-theme", t);
+      } catch (e) {}
+    })();
+  </script>
+  <link rel="stylesheet" href="../assets/css/style.css" />
+</head>
+<body>
+  <header class="site-nav is-scrolled" id="site-nav">
+    <div class="nav-inner">
+      <a href="../index.html" class="nav-brand">Madhavan Seshadri</a>
+      <nav aria-label="Primary navigation">
+        <ul class="nav-links">
+          <li><a href="../index.html#research">Research</a></li>
+          <li><a href="../index.html#experience">Experience</a></li>
+          <li><a href="../index.html#patents">Patents</a></li>
+          <li><a href="index.html" class="is-active">Archive</a></li>
+        </ul>
+      </nav>
+      <div class="nav-actions">
+        <button class="icon-btn" id="theme-toggle" type="button" aria-label="Switch to dark mode" title="Switch to dark mode">
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
+          </svg>
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"/>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="article-wrap">
+    <div class="container-narrow">
+      
+      <a href="index.html" class="article-back">&lsaquo; Back to Writing Archive</a>
+      <p class="article-date">May 16, 2017 &middot; GSoC 2017 &middot; STE||AR Group</p>
+      <h1 class="article-title">SSH into Rostam</h1>
+      <article class="prose"><p>Today, in my first attempts to ssh into the Rostam Cluster hosted at LSU, was hit with a roadblock but in the process learnt quite a bit about the encryption system and how the public/private keys are used for authentication, though was not relevant to the solution of the problem.</p>
+<h3>Rostam</h3>
+<p>Rostam is an all compute node cluster at LSU CCT lab. It has various computing nodes and different machines. Rostam uses SLURM for job scheduling and has been partitioned into many smaller compute cluster. More details about the cluster can be found at <a href="https://github.com/STEllAR-GROUP/hpx/wiki/Running-HPX-on-Rostam" target="_blank" rel="noopener">Wiki</a>.</p>
+<p>For this project, I would be possibly required to use Bahram/Reno/Tycho, using the following type of commands:</p>
+<pre><code>srun -p &lt;partition&gt; -N &lt;number-of-nodes&gt; &lt;path-hpx-application&gt; [-n &lt;number-of-processes&gt;] [-c &lt;number-of-cores-per-process&gt;]</code></pre>
+<h3>Setting up OpenSSH to the cluster</h3>
+<p>As such the process is to first generate a public/private key pair using ssh-keygen on Unix based systems or using puttygen for the same in Windows.</p>
+<p>Then, the way the system works is to place a public key on the server in ~/.ssh/authorized_keys and then connect to the server with the private key. This ensures that the communication made between the client &amp; server is encrypted and decrypted using relevant keys. This is much more secure than using a password based mechanism for logging in. Key-based authentication mechanism is hard to brute force.</p>
+<p>So, the mistake I had commited was to overlook the permissions while creaating and storing the public/private key pairs. They were stored under &#x27;root&#x27;. So when I was trying to ssh into the cluster, I was met with the issue of key-file not found. My thought was that the owner of the file shouldn&#x27;t affect the login process as it was still able to find the file, but just not open it.</p>
+<p>So once I changed the owner using sudo chown ubuntu:ubuntu ~/.ssh/key-file it worked perfectly. But the whole process took gruesomely long number of hours and my mentor diehlpk helped me fix this in the end.</p>
+<p>A good blog to follow in such a process is <a href="https://help.ubuntu.com/community/SSH/OpenSSH/Keys" target="_blank" rel="noopener">Ubuntu SSH</a></p></article>
+
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>&copy; 2026 Madhavan Seshadri &middot; New York, NY</span>
+      <div class="footer-links">
+        <a href="../index.html">Home</a>
+        <a href="index.html">Writing Archive</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="../assets/js/main.js"></script>
+</body>
+</html>

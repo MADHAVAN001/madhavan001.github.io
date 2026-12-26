@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Mandelbrot HPXCL example — Madhavan Seshadri</title>
+  <meta name="description" content="The first task is to use HPXCL Cuda and execute the Mandelbrot set example. Mandelbrot set is one of the classic examples which can help utilize the data…" />
+  <link rel="icon" type="image/svg+xml" href="../assets/img/favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <script>
+    (function () {
+      try {
+        var t = localStorage.getItem("ms-theme");
+        if (t === "dark" || t === "light") document.documentElement.setAttribute("data-theme", t);
+      } catch (e) {}
+    })();
+  </script>
+  <link rel="stylesheet" href="../assets/css/style.css" />
+</head>
+<body>
+  <header class="site-nav is-scrolled" id="site-nav">
+    <div class="nav-inner">
+      <a href="../index.html" class="nav-brand">Madhavan Seshadri</a>
+      <nav aria-label="Primary navigation">
+        <ul class="nav-links">
+          <li><a href="../index.html#research">Research</a></li>
+          <li><a href="../index.html#experience">Experience</a></li>
+          <li><a href="../index.html#patents">Patents</a></li>
+          <li><a href="index.html" class="is-active">Archive</a></li>
+        </ul>
+      </nav>
+      <div class="nav-actions">
+        <button class="icon-btn" id="theme-toggle" type="button" aria-label="Switch to dark mode" title="Switch to dark mode">
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
+          </svg>
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"/>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="article-wrap">
+    <div class="container-narrow">
+      
+      <a href="index.html" class="article-back">&lsaquo; Back to Writing Archive</a>
+      <p class="article-date">June 2, 2017 &middot; GSoC 2017 &middot; STE||AR Group</p>
+      <h1 class="article-title">Mandelbrot HPXCL example</h1>
+      <article class="prose"><p>The first task is to use HPXCL Cuda and execute the Mandelbrot set example. Mandelbrot set is one of the classic examples which can help utilize the data parallelism in calculating the points. The computation process is extrememly data parallel and my task was to execute this using multiple devices.</p>
+<p>The overall task can be split into multiple parts:</p>
+<ol>
+<li>1. Split computation into multiple units</li>
+<li>2. Retrieve the computed result</li>
+<li>3. Stitch multiple images</li>
+<li>4. Save the combined image</li>
+</ol>
+<p>So, the first part can be achieved by splitting computation between devices by varying the y-coordinate of the computation. The block size was fit to be (16, 16, 1) and grid size of (width / block.x, 1+std::ceil(height / (block.y<em>numDevices)), 1). Kernal can be launched with the following parameters (char </em>image, int width, int height, int yStart) where image is of the dimension width * height and the yStart is the start coordinate.</p>
+<p>Once the kernal is executed the result is available in the buffer which contains *image. The results from different buffers can be retreived and stitched together. Each pizel in the image is represented by three values of (R,G,B) which are stored as three consecutive array elements. For stiching multiple images, since the values are in the continuous order, they can be appended at the end of the array.</p>
+<p>Once the image is stiched, it has to be stored into the file. This is done using libpng library.</p>
+<h3>Result</h3>
+<p>The result of executing 512 X 512 image in 2 devices running on the Rostam cluster.</p>
+<p><img src="https://raw.githubusercontent.com/MADHAVAN001/madhavan001.github.io/master/images/mandelbrot.png" alt="Mandelbrot" loading="lazy"></p>
+<p>The result of executing 1024 X 1024 image in 4 devices running on the Rostam cluster.</p>
+<p><img src="https://raw.githubusercontent.com/MADHAVAN001/madhavan001.github.io/master/images/SingleDevice.png" alt="Mandelbrot" loading="lazy"></p></article>
+
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>&copy; 2026 Madhavan Seshadri &middot; New York, NY</span>
+      <div class="footer-links">
+        <a href="../index.html">Home</a>
+        <a href="index.html">Writing Archive</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="../assets/js/main.js"></script>
+</body>
+</html>

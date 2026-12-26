@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Benchmarks accelerator devices — Madhavan Seshadri</title>
+  <meta name="description" content="In this post, I shall compare and contrast the different benchmarking tools available for Benchmarking GPU Devices running CUDA and OpenCL. The main aim…" />
+  <link rel="icon" type="image/svg+xml" href="../assets/img/favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <script>
+    (function () {
+      try {
+        var t = localStorage.getItem("ms-theme");
+        if (t === "dark" || t === "light") document.documentElement.setAttribute("data-theme", t);
+      } catch (e) {}
+    })();
+  </script>
+  <link rel="stylesheet" href="../assets/css/style.css" />
+</head>
+<body>
+  <header class="site-nav is-scrolled" id="site-nav">
+    <div class="nav-inner">
+      <a href="../index.html" class="nav-brand">Madhavan Seshadri</a>
+      <nav aria-label="Primary navigation">
+        <ul class="nav-links">
+          <li><a href="../index.html#research">Research</a></li>
+          <li><a href="../index.html#experience">Experience</a></li>
+          <li><a href="../index.html#patents">Patents</a></li>
+          <li><a href="index.html" class="is-active">Archive</a></li>
+        </ul>
+      </nav>
+      <div class="nav-actions">
+        <button class="icon-btn" id="theme-toggle" type="button" aria-label="Switch to dark mode" title="Switch to dark mode">
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
+          </svg>
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"/>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="article-wrap">
+    <div class="container-narrow">
+      
+      <a href="index.html" class="article-back">&lsaquo; Back to Writing Archive</a>
+      <p class="article-date">June 21, 2017 &middot; GSoC 2017 &middot; STE||AR Group</p>
+      <h1 class="article-title">Benchmarks accelerator devices</h1>
+      <article class="prose"><p>In this post, I shall compare and contrast the different benchmarking tools available for Benchmarking GPU Devices running CUDA and OpenCL. The main aim is to be able to make an informed decision about the benchmarks to be selected for testing HPXCL.</p>
+<h3>SPEC ACCEL (Standard Performance Evaluation Corporation for Accelerators)</h3>
+<p>Derived from Parboil Benchmark from the IMPACT Research Group of University of Illinois at Urbana-Champaign. [2]</p>
+<p>Features:</p>
+<ol>
+<li>1. Runs under OpenCL and OpenACC APIs.</li>
+<li>2. Measures performance of accelerator, host CPU, memory transfer between host and accelerator, other drivers and libraries.</li>
+<li>4. Provide 19 tests for OpenCL enabled benchmarking and 15 for OpenMP enabled benchmarking.</li>
+</ol>
+<p>List of Problems:</p>
+<p><img src="https://raw.githubusercontent.com/MADHAVAN001/madhavan001.github.io/master/images/SPEC_list_problems.PNG" alt="SPEC_LIST" loading="lazy"></p>
+<h3>Lulesh (Livermore Unstructured Lagrangian Explicit Shock Hydrodynamics)</h3>
+<p>Lulesh Benchmark was co-designed as Lawrence Livermore National Lab.</p>
+<p>LULESH is a highly simplified application, hard-coded to only solve a simple Sedov blast problem with analytic answers – but represents the numerical algorithms, data motion, and programming style typical in scientific C or C++ based applications. [1]</p>
+<p>Features:</p>
+<ol>
+<li>1. Both OpenCL and CUDA versions available.</li>
+<li>2. Contains three main kernels of Hexahedron Volume Calculation, Force Calculation and Calculate linear and quadratic artificial viscosity coefficients.</li>
+</ol>
+<p>List of Problems:</p>
+<p>Sedov Blast Problem</p>
+<h3>HPCChallenge</h3>
+<p>This benchmark is used for the testing a number of independent attributes of the performance of High Performance Computer (HPC) Systems. Project sponsored by DARPA High Productivity Computing Systems program, United States Department of Energy and the National Science Foundation [3].</p>
+<p>Features:</p>
+<ol>
+<li>1. Used for benchmarking HPC systems.</li>
+<li>2. Assumes System under test is a cluster of shared memory multi-processor systems connected to a network.</li>
+<li>3. Runs with different modes of operation, nodes, for instance single (randomly selected node on a cluster), star (independent copy of results were run concurrently) and global (processors were working in coordination)</li>
+</ol>
+<p>List of Problems:</p>
+<p><img src="https://raw.githubusercontent.com/MADHAVAN001/madhavan001.github.io/master/images/HPCC_list_problems.PNG" alt="HPCC_LIST" loading="lazy"></p>
+<h3>Parallel Research Kernels (PRK)</h3>
+<p>Developed by Intel Labs. This set of kernels covers the most common patterns of</p>
+<p>communication, computation and synchronization encountered</p>
+<p>in parallel HPC applications. [4]</p>
+<p>Features:</p>
+<ol>
+<li>1. Three Kernels are discussed in detail in the paper, namely Refcount Kernel, Sparse Kernel and Branch Kernel.</li>
+<li>2. Discusses the steps involved in the parallelization of the kernel.</li>
+</ol>
+<p>List of Problems:</p>
+<p><img src="https://raw.githubusercontent.com/MADHAVAN001/madhavan001.github.io/master/images/PRK_list_problems.PNG" alt="PRK_LIST" loading="lazy"></p>
+<p>Details in [4].</p>
+<h3>NAS Parallel Benchmark</h3>
+<p>This benchmarks is developed by NASA Advanced Supercomputing division for performance evaluation of Highly Parallel Supercomputers. [7]</p>
+<p>Features:</p>
+<ol>
+<li>1. Five main kernels are available for computation.</li>
+<li>2. Focused towards measuring the communication bottlenecks of systems under test.</li>
+<li>3. More suitable for testing MPI-like systems.</li>
+</ol>
+<p>List of Problems:</p>
+<p><img src="https://raw.githubusercontent.com/MADHAVAN001/madhavan001.github.io/master/images/NAS_list_problems.PNG" alt="NAS" loading="lazy"></p>
+<h3>DGEMM</h3>
+<p>This benchmark is developed by Sandia National Laboratories.</p>
+<p>The Crossroads/N9 DGEMM benchmark is a simple, multi-threaded, dense-matrix multiply benchmark. The code is designed to measure the sustained, floating-point computational rate of a single node. [6]</p>
+<p>Features:</p>
+<ol>
+<li>1. This benchmark is used for testing individual node in the network.</li>
+</ol>
+<p>List of Problems:</p>
+<p>Dense Matrix Multiplication problem.</p>
+<h3>NERSC-8(TRINITY BENCHMARKS)</h3>
+<p>This benchmark is developed by National Energy Research Scientific Computing Center. The set of kernels are used for Trinity System Procurement.[5]</p>
+<p>Features:</p>
+<ol>
+<li>1. There are two kinds of behcmarks:</li>
+</ol>
+<p>a. Mini Apllications: miniFE, miniGhost, AMG, UMT, GTC, MILC, SNAP, and miniDFT</p>
+<p>b. Micro Benchmarks: Pynamic, STREAM, OMB, SMB, ZiaTest, IOR, Metabench, PSNAP, FSTest, mpimemu, and UPC_FT</p>
+<ol>
+<li>2. Detailed problem is explained in the images below.</li>
+</ol>
+<p>List of Problems:</p>
+<p><img src="https://raw.githubusercontent.com/MADHAVAN001/madhavan001.github.io/master/images/TRINITY_list_problems.PNG" alt="TRINITY_1" loading="lazy"></p>
+<p><img src="https://raw.githubusercontent.com/MADHAVAN001/madhavan001.github.io/master/images/TRINITY_list_problems2.PNG" alt="TRINITY_2" loading="lazy"></p>
+<h3>References:</h3>
+<p>[1] Livermore Unstructured Lagrangian Explicit Shock Hydrodynamics (LULESH). Retrieved from: <a href="https://codesign.llnl.gov/lulesh.php" target="_blank" rel="noopener">https://codesign.llnl.gov/lulesh.php</a> on: 20 June 2017</p>
+<p>[2] The Standard Performance Evaluation Corporation (SPEC). Retrieved from: <a href="http://www.spec.org/" target="_blank" rel="noopener">http://www.spec.org/</a> on: 20 June 2017</p>
+<p>[3] HPC Challenge Benchmark. Retrieved from: <a href="http://icl.cs.utk.edu/hpcc/" target="_blank" rel="noopener">http://icl.cs.utk.edu/hpcc/</a> on: 20 June 2017</p>
+<p>[4] The Parallel Research Kernels. Retrieved from: <a href="https://pdfs.semanticscholar.org/764f/2039c7e6e1181e33f704d8dc37cb715d9aaf.pdf" target="_blank" rel="noopener">https://pdfs.semanticscholar.org/764f/2039c7e6e1181e33f704d8dc37cb715d9aaf.pdf</a> on: 20 June 2017</p>
+<p>[5] NERSC-8(TRINITY Benchmark). Retrieved From: <a href="http://www.nersc.gov/users/computational-systems/cori/nersc-8-procurement/trinity-nersc-8-rfp/nersc-8-trinity-benchmarks/" target="_blank" rel="noopener">http://www.nersc.gov/users/computational-systems/cori/nersc-8-procurement/trinity-nersc-8-rfp/nersc-8-trinity-benchmarks/</a> on: 2nd July 2017</p>
+<p>[6] DGEMM. Retrieved From: <a href="http://www.nersc.gov/research-and-development/apex/apex-benchmarks/dgemm/" target="_blank" rel="noopener">http://www.nersc.gov/research-and-development/apex/apex-benchmarks/dgemm/</a> on: 2nd July 2017</p>
+<p>[7] NAS Parallel Benchmarks. Retrieved From: <a href="https://www.nas.nasa.gov/publications/npb.html" target="_blank" rel="noopener">https://www.nas.nasa.gov/publications/npb.html</a> on: 2nd July 2017</p></article>
+
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>&copy; 2026 Madhavan Seshadri &middot; New York, NY</span>
+      <div class="footer-links">
+        <a href="../index.html">Home</a>
+        <a href="index.html">Writing Archive</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="../assets/js/main.js"></script>
+</body>
+</html>

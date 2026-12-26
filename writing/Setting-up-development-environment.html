@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Setting up development environment — Madhavan Seshadri</title>
+  <meta name="description" content="So, as such I had previously compiled and built hpx, hpxcl for Windows with Visual Studio 2015 during the proposal phase of GSoC. Now, I need will be…" />
+  <link rel="icon" type="image/svg+xml" href="../assets/img/favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <script>
+    (function () {
+      try {
+        var t = localStorage.getItem("ms-theme");
+        if (t === "dark" || t === "light") document.documentElement.setAttribute("data-theme", t);
+      } catch (e) {}
+    })();
+  </script>
+  <link rel="stylesheet" href="../assets/css/style.css" />
+</head>
+<body>
+  <header class="site-nav is-scrolled" id="site-nav">
+    <div class="nav-inner">
+      <a href="../index.html" class="nav-brand">Madhavan Seshadri</a>
+      <nav aria-label="Primary navigation">
+        <ul class="nav-links">
+          <li><a href="../index.html#research">Research</a></li>
+          <li><a href="../index.html#experience">Experience</a></li>
+          <li><a href="../index.html#patents">Patents</a></li>
+          <li><a href="index.html" class="is-active">Archive</a></li>
+        </ul>
+      </nav>
+      <div class="nav-actions">
+        <button class="icon-btn" id="theme-toggle" type="button" aria-label="Switch to dark mode" title="Switch to dark mode">
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
+          </svg>
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"/>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="article-wrap">
+    <div class="container-narrow">
+      
+      <a href="index.html" class="article-back">&lsaquo; Back to Writing Archive</a>
+      <p class="article-date">May 17, 2017 &middot; GSoC 2017 &middot; STE||AR Group</p>
+      <h1 class="article-title">Setting up development environment</h1>
+      <article class="prose"><p>So, as such I had previously compiled and built hpx, hpxcl for Windows with Visual Studio 2015 during the proposal phase of GSoC.</p>
+<p>Now, I need will be shifting development machine and will not be having a laptop with cuda compatability for a brief period of time. So, I need to be able to write code on my development machine and run it on Rostam in the mean-time. Since I need to be able to make sure, the code builds properly, I needed to install in my development Machine (Windows and Ubuntu on Windows) and Rostam.</p>
+<h3>Installing HPX on Windows</h3>
+<p>It is necessary to ensure that all the pre-requisites of the project are installed first and are discoverable.</p>
+<p><strong>Boost</strong> can be downloaded from the official repository. SInce non-static libraries are to be used for HPX, we need to build and install the non-static libraries of boost. Installation of boost can be done by following this <a href="https://codeyarns.com/2014/06/06/how-to-build-boost-using-visual-studio/" target="_blank" rel="noopener">blog</a>. It is imperative to keep the compiler in mind, as multiple Visual C++ run-time could be installed on the machine and only the same must be used for boost installation and in Visual Studio. For example, if we are to use Visual Studio 2015, which usually uses MSVC 14.0, then  the same must be used for boost.</p>
+<p><strong>Hwloc</strong> is the hardware locality library for MPI. The appropriate libraries can just be used from the website. HWLOC_ROOT can be configured accordingly.</p>
+<p>Currently, the 64-bit build of the code is successful, hkaiser is working on the 32-bit build.</p>
+<h3>Building HPXCL on Windows</h3>
+<p>Since the development of HPXCL, would require the appropriate opencl and cuda libraries, the same needs to be downloaded.</p>
+<p>Using NVIDIA Graphics card, the NVIDIA Toolkit encompasses the required libraries for both opencl and cuda. CUDA is only compatible on NVIDIA Graphics card.</p>
+<p>While using Graphics Card from other vendors, the appropriate OpenCL libraries need to be downloaded separately and installed. HPXCL will then find the OpenCL libraries based on the environment automatically. I made this change in the CMakeLists file on the <a href="https://github.com/STEllAR-GROUP/hpxcl/pull/43" target="_blank" rel="noopener">Pull Request</a>.</p>
+<h3>Installing HPX on Rostam</h3>
+<p>All the pre-requisites are previously installed on Rostam, and usually multiple versions of the same.</p>
+<p>The appropriate versions of the libraries can be loaded using a command similar to the following,</p>
+<pre><code>module load cmake/3.7.2 gcc/6.3.0 boost/1.63.0-gcc6.3.0
+</code></pre>
+<p>Then HPX can be installed normally by issuing make install.</p></article>
+
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>&copy; 2026 Madhavan Seshadri &middot; New York, NY</span>
+      <div class="footer-links">
+        <a href="../index.html">Home</a>
+        <a href="index.html">Writing Archive</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="../assets/js/main.js"></script>
+</body>
+</html>

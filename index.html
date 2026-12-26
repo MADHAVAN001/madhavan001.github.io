@@ -1,18 +1,753 @@
----
-layout: default
----
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Madhavan Seshadri — Machine Learning &amp; AI Engineering Leader</title>
+  <meta name="description" content="Madhavan Seshadri is an Engineering Manager in Machine Learning at Bloomberg leading AI across Law, Tax, and Government. Research in neuro-symbolic reasoning, LLM safety, and distributed ML systems." />
+  <meta property="og:title" content="Madhavan Seshadri — Machine Learning &amp; AI Engineering Leader" />
+  <meta property="og:description" content="Engineering Manager, Machine Learning at Bloomberg. Neuro-symbolic legal AI, LLM evaluation &amp; safety, and large-scale retrieval systems." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://madhavan001.github.io/" />
+  <link rel="canonical" href="https://madhavan001.github.io/" />
+  <link rel="icon" type="image/svg+xml" href="assets/img/favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <script>
+    (function () {
+      try {
+        var t = localStorage.getItem("ms-theme");
+        if (t === "dark" || t === "light") document.documentElement.setAttribute("data-theme", t);
+      } catch (e) {}
+    })();
+  </script>
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body>
+  <!-- Sticky Frosted Navigation -->
+  <header class="site-nav" id="site-nav">
+    <div class="nav-inner">
+      <a href="#top" class="nav-brand">Madhavan Seshadri</a>
 
-<div class="posts">
-  {% for post in site.posts %}
-    <article class="post">
+      <nav aria-label="Primary navigation">
+        <ul class="nav-links">
+          <li><a href="#focus">Focus</a></li>
+          <li><a href="#research">Research</a></li>
+          <li><a href="#experience">Experience</a></li>
+          <li><a href="#patents">Patents</a></li>
+          <li><a href="#open-source">Open Source</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
 
-      <h1><a href="{{ site.baseurl }}{{ post.url }}">{{ post.title }}</a></h1>
+      <div class="nav-actions">
+        <button class="icon-btn" id="theme-toggle" type="button" aria-label="Switch to dark mode" title="Switch to dark mode">
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
+          </svg>
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"/>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/>
+          </svg>
+        </button>
 
-      <div class="entry">
-        {{ post.excerpt }}
+        <button class="icon-btn menu-btn" id="menu-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-nav">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true">
+            <line x1="4" y1="8" x2="20" y2="8"/>
+            <line x1="4" y1="16" x2="20" y2="16"/>
+          </svg>
+        </button>
       </div>
+    </div>
+  </header>
 
-      <a href="{{ site.baseurl }}{{ post.url }}" class="read-more">Read More</a>
-    </article>
-  {% endfor %}
-</div>
+  <!-- Mobile Navigation Drawer -->
+  <nav class="mobile-nav" id="mobile-nav" aria-label="Mobile navigation">
+    <ul>
+      <li><a href="#focus">Focus</a></li>
+      <li><a href="#research">Research</a></li>
+      <li><a href="#experience">Experience</a></li>
+      <li><a href="#patents">Patents</a></li>
+      <li><a href="#open-source">Open Source</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+
+  <main id="top">
+    <!-- Hero -->
+    <section class="hero">
+      <div class="container">
+        <div class="hero-portrait-wrap">
+          <img class="hero-portrait" src="assets/img/portrait.jpg" alt="Portrait of Madhavan Seshadri" width="224" height="224" />
+        </div>
+        <p class="hero-eyebrow">Engineering Manager, Machine Learning &middot; Bloomberg &middot; New York</p>
+        <h1 class="hero-title">Building trustworthy AI systems at scale.</h1>
+        <p class="hero-subtitle">
+          I lead machine learning teams across Bloomberg Law, Tax, and Government — turning neuro-symbolic reasoning, LLM safety, and large-scale retrieval into production products professionals rely on.
+        </p>
+        <div class="hero-cta-row">
+          <a href="#research" class="btn-primary">Explore Research</a>
+          <a href="#contact" class="link-chevron">Get in touch</a>
+        </div>
+
+        <div class="metrics-strip reveal" aria-label="Career highlights">
+          <div>
+            <div class="metric-value">~20</div>
+            <div class="metric-label">Engineers &amp; ML scientists<br/>across 3 teams</div>
+          </div>
+          <div>
+            <div class="metric-value">7</div>
+            <div class="metric-label">Granted U.S. patents<br/>(+2 pending filings)</div>
+          </div>
+          <div>
+            <div class="metric-value">200+</div>
+            <div class="metric-label">Research citations<br/>h-index 7 &middot; EMNLP, ACL, TMLR</div>
+          </div>
+          <div>
+            <div class="metric-value">200M+</div>
+            <div class="metric-label">Federal legal filings<br/>processed on Spark</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Focus Spotlight 1: Neuro-Symbolic Legal AI -->
+    <section class="band band-subtle" id="focus">
+      <div class="container">
+        <div class="spotlight-grid reveal">
+          <div class="spotlight-copy">
+            <p class="section-eyebrow">Featured Research Direction</p>
+            <h3>Neuro-symbolic reasoning for high-stakes domains.</h3>
+            <p>
+              In law and tax, fluent text is never enough — conclusions must be grounded, verifiable, and resilient under rule changes. My recent collaborations combine LLM perception with symbolic inference, event knowledge graphs, and contamination-aware evaluation.
+            </p>
+            <a href="#research" class="link-chevron">View 2026 publications</a>
+
+            <ul class="spotlight-highlights">
+              <li>
+                <span class="hl-key">PercepLog-0</span>
+                <span class="hl-val">EMNLP 2026 Findings &middot; +58% vs. direct LLM</span>
+              </li>
+              <li>
+                <span class="hl-key">ARGUS Event Knowledge Graphs</span>
+                <span class="hl-val">NLLP @ EMNLP 2026</span>
+              </li>
+              <li>
+                <span class="hl-key">Reasoners or Translators?</span>
+                <span class="hl-val">SURGeLLM @ ACL 2026</span>
+              </li>
+            </ul>
+          </div>
+
+          <div class="spotlight-media">
+            <img class="img-light" src="assets/img/reasoning-light.jpg" alt="Frosted glass prisms and titanium nodes symbolizing structured neuro-symbolic reasoning" loading="lazy" />
+            <img class="img-dark" src="assets/img/reasoning-dark.jpg" alt="Smoked obsidian glass prisms and space-black titanium nodes symbolizing structured neuro-symbolic reasoning" loading="lazy" />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Focus Spotlight 2: Safety, Evaluation & Three Pillars -->
+    <section class="band">
+      <div class="container">
+        <div class="spotlight-grid is-reversed reveal">
+          <div class="spotlight-media">
+            <img src="assets/img/safety-optics.jpg" alt="Precision-milled optical lenses and brushed aluminum ring symbolizing rigorous evaluation and clarity" loading="lazy" />
+          </div>
+
+          <div class="spotlight-copy">
+            <p class="section-eyebrow">Safety &amp; Evaluation</p>
+            <h3>Shipping generative AI with statistical rigor.</h3>
+            <p>
+              Before an AI assistant reaches legal or tax practitioners, it needs clear threat models and repeatable measurement. I established dedicated AI safety and evaluation workstreams — pairing red-teaming taxonomies with LLM-as-a-Judge methods calibrated for skewed real-world distributions.
+            </p>
+            <a href="https://arxiv.org/abs/2509.12382" target="_blank" rel="noopener" class="link-chevron">Read LLM-as-a-Judge paper</a>
+
+            <ul class="spotlight-highlights">
+              <li>
+                <span class="hl-key">Red-Teaming Threat Model</span>
+                <span class="hl-val">TMLR 2025</span>
+              </li>
+              <li>
+                <span class="hl-key">Legal RAG Evaluation</span>
+                <span class="hl-val">EARL @ RecSys 2025</span>
+              </li>
+              <li>
+                <span class="hl-key">Search &amp; Ranking Impact</span>
+                <span class="hl-val">+15% nDCG / MRR</span>
+              </li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="pillars-grid reveal" style="margin-top: clamp(56px, 7vw, 88px);">
+          <div class="pillar">
+            <div class="pillar-index">01</div>
+            <h3>Applied GenAI &amp; Search</h3>
+            <p>Leading wide releases of Bloomberg’s Law &amp; Tax AI Assistant, deep-research multi-agent workflows, query planning, hybrid retrieval, and cross-encoder re-ranking over statutes and regulations.</p>
+          </div>
+          <div class="pillar">
+            <div class="pillar-index">02</div>
+            <h3>Organization &amp; Strategy</h3>
+            <p>Managing 3 teams (~20 engineers) through tech leads, founding BGOV’s first ML team from zero, and driving external academic partnerships via Visiting Scholars, Capstones, and AI Symposia.</p>
+          </div>
+          <div class="pillar">
+            <div class="pillar-index">03</div>
+            <h3>Distributed Systems</h3>
+            <p>Spark pipelines at 200M+ legal filings, Visa pub-sub transaction systems at 400M daily events, Apache Flume telemetry at 40k logs/sec, and asynchronous CUDA/HPX runtime programming.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Publications -->
+    <section class="band band-subtle" id="research">
+      <div class="container">
+        <div class="section-header reveal">
+          <p class="section-eyebrow">Selected Research</p>
+          <h2 class="section-title">Publications.</h2>
+          <p class="section-lead">
+            Peer-reviewed papers across neuro-symbolic legal reasoning, LLM red-teaming, statistical evaluation, robot perception, high-performance computing, and multi-agent routing.
+          </p>
+        </div>
+
+        <div class="filter-bar" id="pub-filters" role="group" aria-label="Filter publications by topic">
+          <div class="filter-tabs">
+            <button type="button" class="filter-tab is-active" data-filter="all" aria-pressed="true">All</button>
+            <button type="button" class="filter-tab" data-filter="legal-ai" aria-pressed="false">Legal AI</button>
+            <button type="button" class="filter-tab" data-filter="safety" aria-pressed="false">Safety &amp; Eval</button>
+            <button type="button" class="filter-tab" data-filter="robotics" aria-pressed="false">Robotics</button>
+            <button type="button" class="filter-tab" data-filter="systems" aria-pressed="false">Systems &amp; Agents</button>
+          </div>
+          <span class="filter-count" id="pub-count">9 papers</span>
+        </div>
+
+        <div class="pub-list">
+          <article class="pub-item" data-category="legal-ai">
+            <div class="pub-year">2026</div>
+            <div>
+              <div class="pub-meta-top">
+                <span class="pub-venue">EMNLP 2026 Findings</span>
+                <span class="pub-tag">Neuro-Symbolic &middot; Legal Reasoning</span>
+              </div>
+              <h3 class="pub-title">PercepLog-0: LLM-Augmented Backward Chaining for Legal Reasoning</h3>
+              <p class="pub-authors">Parisa Kordjamshidi, Sai Amrit Bulusu, <strong>Madhavan Seshadri</strong>, Samer Aslan, Leslie Barrett, Enrico Santus</p>
+              <p class="pub-summary">Query-driven backward chaining directly over raw statutory text, achieving average relative improvements of 58% over direct LLM reasoning and 16% over full-translation Prolog pipelines across five legal domains.</p>
+              <div class="pub-links">
+                <a href="https://aclanthology.org/2026.findings-emnlp.2099/" target="_blank" rel="noopener">ACL Anthology</a>
+                <a href="https://dblp.org/rec/conf/emnlp/KordjamshidiBSABS26" target="_blank" rel="noopener">DBLP</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="pub-item" data-category="legal-ai">
+            <div class="pub-year">2026</div>
+            <div>
+              <div class="pub-meta-top">
+                <span class="pub-venue">NLLP Workshop @ EMNLP 2026</span>
+                <span class="pub-tag">Knowledge Graphs &middot; Legal QA</span>
+              </div>
+              <h3 class="pub-title">ARGUS: Role-Aware Event Knowledge Graphs for U.S. Employment-Discrimination Complaints</h3>
+              <p class="pub-authors">Sriram Kannan, Swetha Saseendran, Vishnu Vardhan Reddy Kandi, Leslie Barrett, <strong>Madhavan Seshadri</strong>, Enrico Santus</p>
+              <p class="pub-summary">Source-grounded 5W1H pipeline constructing document-level event knowledge graphs from CourtListener complaints, improving claim classification and document-scoped legal QA.</p>
+              <div class="pub-links">
+                <a href="https://aclanthology.org/2026.nllp-1.14/" target="_blank" rel="noopener">ACL Anthology</a>
+                <a href="https://arxiv.org/abs/2609.30184" target="_blank" rel="noopener">arXiv</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="pub-item" data-category="legal-ai safety">
+            <div class="pub-year">2026</div>
+            <div>
+              <div class="pub-meta-top">
+                <span class="pub-venue">SURGeLLM Workshop @ ACL 2026</span>
+                <span class="pub-tag">Contamination Analysis &middot; Tax Law</span>
+              </div>
+              <h3 class="pub-title">Reasoners or Translators? Contamination-aware Evaluation and Neuro-Symbolic Robustness on Tax Law</h3>
+              <p class="pub-authors">Parisa Kordjamshidi, Samer Aslan, <strong>Madhavan Seshadri</strong>, Leslie Barrett, Enrico Santus</p>
+              <p class="pub-summary">Demonstrates how benchmark contamination inflates apparent LLM legal reasoning and shows that hybrid LLM-to-Prolog translation pipelines are far more robust under statutory and case perturbations.</p>
+              <div class="pub-links">
+                <a href="https://aclanthology.org/2026.surgellm-1.23/" target="_blank" rel="noopener">ACL Anthology</a>
+                <a href="https://arxiv.org/abs/2605.16052" target="_blank" rel="noopener">arXiv</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="pub-item" data-category="safety legal-ai">
+            <div class="pub-year">2025</div>
+            <div>
+              <div class="pub-meta-top">
+                <span class="pub-venue">EARL Workshop @ RecSys 2025</span>
+                <span class="pub-tag">LLM-as-a-Judge &middot; Legal RAG</span>
+              </div>
+              <h3 class="pub-title">LLM-as-a-Judge: Rapid Evaluation of Legal Document Recommendation for Retrieval-Augmented Generation</h3>
+              <p class="pub-authors">Anu Pradhan, Alexandra Ortan, Apurv Verma, <strong>Madhavan Seshadri</strong></p>
+              <p class="pub-summary">Establishes Gwet’s AC2, rank correlation, and Wilcoxon Signed-Rank tests with Benjamini-Hochberg corrections as statistically sound tools for evaluating legal RAG systems.</p>
+              <div class="pub-links">
+                <a href="https://arxiv.org/abs/2509.12382" target="_blank" rel="noopener">arXiv</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="pub-item" data-category="safety">
+            <div class="pub-year">2025</div>
+            <div>
+              <div class="pub-meta-top">
+                <span class="pub-venue">TMLR 2025</span>
+                <span class="pub-tag">AI Safety &middot; Red-Teaming</span>
+              </div>
+              <h3 class="pub-title">Operationalizing a Threat Model for Red-Teaming Large Language Models (LLMs)</h3>
+              <p class="pub-authors">Apurv Verma, Satyapriya Krishna, Sebastian Gehrmann, <strong>Madhavan Seshadri</strong>, Anu Pradhan, Tom Ault, Leslie Barrett, David Rabinowitz, John Doucette, NhatHai Phan</p>
+              <p class="pub-summary">Systematization of knowledge and practitioner threat-model taxonomy spanning the LLM lifecycle — mapping attack motifs, entry points, defenses, and operational red-teaming strategies.</p>
+              <div class="pub-links">
+                <a href="https://openreview.net/forum?id=sSAp8ITBpC" target="_blank" rel="noopener">OpenReview</a>
+                <a href="https://arxiv.org/abs/2407.14937" target="_blank" rel="noopener">arXiv</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="pub-item" data-category="robotics">
+            <div class="pub-year">2021</div>
+            <div>
+              <div class="pub-meta-top">
+                <span class="pub-venue">Columbia University CRLab</span>
+                <span class="pub-tag">Active Perception &middot; Manipulation</span>
+              </div>
+              <h3 class="pub-title">Mobile Manipulation Leveraging Multiple Views</h3>
+              <p class="pub-authors">David Watkins-Valls, Peter K. Allen, Henrique Maia, <strong>Madhavan Seshadri</strong>, Jonathan Sanabria, Nicholas Waytowich, Jacob Varley</p>
+              <p class="pub-summary">Next-best-view planning and localization-free panoramic navigation coupled with two-view shape completion for more accurate robotic grasping in real-world scanned environments.</p>
+              <div class="pub-links">
+                <a href="https://arxiv.org/abs/2110.00717" target="_blank" rel="noopener">arXiv</a>
+                <a href="https://crlab.cs.columbia.edu/mobilemanipulation/" target="_blank" rel="noopener">Project Page</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="pub-item" data-category="systems">
+            <div class="pub-year">2018</div>
+            <div>
+              <div class="pub-meta-top">
+                <span class="pub-venue">IEEE/ACM ESPM2 Workshop</span>
+                <span class="pub-tag">High-Performance Computing &middot; CUDA</span>
+              </div>
+              <h3 class="pub-title">Integration of CUDA Processing within the C++ Library for Parallelism and Concurrency (HPX)</h3>
+              <p class="pub-authors">Patrick Diehl, <strong>Madhavan Seshadri</strong>, Thomas Heller, Hartmut Kaiser</p>
+              <p class="pub-summary">Asynchronous data transfers and CUDA kernel launches integrated natively into HPX execution graphs, enabling zero-overhead overlap across local and remote cluster GPUs.</p>
+              <div class="pub-links">
+                <a href="https://arxiv.org/abs/1810.11482" target="_blank" rel="noopener">arXiv</a>
+                <a href="https://doi.org/10.1109/ESPM2.2018.00006" target="_blank" rel="noopener">IEEE DOI</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="pub-item" data-category="systems">
+            <div class="pub-year">2017</div>
+            <div>
+              <div class="pub-meta-top">
+                <span class="pub-venue">IEEE TETCI</span>
+                <span class="pub-tag">Multi-Agent Systems &middot; Optimization</span>
+              </div>
+              <h3 class="pub-title">Routing Multiple Vehicles Cooperatively: Minimizing Road Network Breakdown Probability</h3>
+              <p class="pub-authors">Hongliang Guo, Zhiguang Cao, <strong>Madhavan Seshadri</strong>, Jie Zhang, Dusit Niyato, Ulrich Fastenrath</p>
+              <p class="pub-summary">Cooperative routing framework designed to prevent cascading congestion and minimize breakdown probability across urban road networks.</p>
+              <div class="pub-links">
+                <a href="https://scholar.google.com/citations?user=eEucBdcAAAAJ&amp;hl=en" target="_blank" rel="noopener">Google Scholar</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="pub-item" data-category="systems">
+            <div class="pub-year">2017</div>
+            <div>
+              <div class="pub-meta-top">
+                <span class="pub-venue">20th IEEE ITSC</span>
+                <span class="pub-tag">Multi-Agent Routing &middot; Auctions</span>
+              </div>
+              <h3 class="pub-title">Multiagent-based Cooperative Vehicle Routing Using Node Pressure and Auctions</h3>
+              <p class="pub-authors"><strong>Madhavan Seshadri</strong>, Zhiguang Cao, Hongliang Guo, Jie Zhang, Ulrich Fastenrath</p>
+              <p class="pub-summary">Agent-based coordination combining node-pressure signals and auction mechanisms to distribute traffic demand dynamically across congested intersections.</p>
+              <div class="pub-links">
+                <a href="https://scholar.google.com/citations?user=eEucBdcAAAAJ&amp;hl=en" target="_blank" rel="noopener">Google Scholar</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Experience & Education -->
+    <section class="band" id="experience">
+      <div class="container">
+        <div class="section-header reveal">
+          <p class="section-eyebrow">Career</p>
+          <h2 class="section-title">Experience.</h2>
+          <p class="section-lead">
+            From distributed payments infrastructure in Singapore to leading machine learning organizations in New York.
+          </p>
+        </div>
+
+        <div class="timeline reveal">
+          <div class="timeline-row">
+            <div class="timeline-date">
+              Oct 2025 – Present
+              <span class="timeline-loc">New York, NY</span>
+            </div>
+            <div>
+              <h3 class="timeline-role">Engineering Manager, Machine Learning</h3>
+              <div class="timeline-org">Bloomberg &middot; Law, Tax &amp; Government</div>
+              <ul class="timeline-bullets">
+                <li>Lead the AI organization (3 teams, ~20 engineers through tech leads), shipping the AI Assistant and multi-initiative platform releases across Bloomberg Law and Tax.</li>
+                <li>Directed a flagship competitive initiative in Tax spanning cross-encoder re-ranking, query planning, hybrid statutory search, and end-to-end deep-research multi-agent workflows.</li>
+                <li>Co-authored peer-reviewed work on LLM red-teaming (TMLR 2025) and neuro-symbolic legal reasoning (ACL / EMNLP 2026), embedding safety and robustness standards into production.</li>
+                <li>Partner across Legal, Risk, Platform, and Security leadership while spearheading academic collaborations (Visiting Scholars, Capstones, Fellowships, and AI Symposia).</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="timeline-row">
+            <div class="timeline-date">
+              Dec 2023 – Oct 2025
+              <span class="timeline-loc">New York, NY</span>
+            </div>
+            <div>
+              <h3 class="timeline-role">Machine Learning Team Lead, BGOV AI &amp; Search ML</h3>
+              <div class="timeline-org">Bloomberg &middot; Law, Tax &amp; Government</div>
+              <ul class="timeline-bullets">
+                <li>Founded Bloomberg Government’s first ML team from zero — hiring, onboarding, and mentoring ~10 ML scientists and engineers into a new domain.</li>
+                <li>Delivered <em>Answers, Assistant</em>, the organization’s flagship generative-AI RAG question-answering experience for Law and Tax, unblocking an at-risk launch to meet its target date.</li>
+                <li>Shipped hybrid and semantic search, retrieval, and re-ranking models across distinct domains, lifting nDCG/MRR by 15% and filing two additional patents.</li>
+                <li>Established an AI safety workstream and championed LLM-as-a-Judge evaluation benchmarks covering extraction, QA, relevance, agentic tasks, and summarization.</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="timeline-row">
+            <div class="timeline-date">
+              Feb 2021 – Dec 2023
+              <span class="timeline-loc">New York, NY</span>
+            </div>
+            <div>
+              <h3 class="timeline-role">Machine Learning Engineer</h3>
+              <div class="timeline-org">Bloomberg Law</div>
+              <ul class="timeline-bullets">
+                <li>Filed the first patent out of Bloomberg Law Engineering in over a decade for legal case-outcome prediction, establishing the group’s applied-ML IP foundation.</li>
+                <li>Engineered distributed Spark pipelines across ~5M cases and 200M+ filings to mine ~1,500 salient legal event phrases, seeding four downstream AI product directions.</li>
+                <li>Consolidated two production NLP models into one multi-head attention network with custom focal loss — achieving ~0.89 F1 on 9-category outcomes and 0.98 F1 on class-action detection.</li>
+                <li>Built a hybrid rule-plus-neural pipeline linking court motions to rulings (fine-tuned NLI at 90% accuracy), an early production neuro-symbolic system for legal procedure.</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="timeline-row">
+            <div class="timeline-date">
+              Jul 2017 – Jul 2019
+              <span class="timeline-loc">Singapore</span>
+            </div>
+            <div>
+              <h3 class="timeline-role">Software Engineer, Data Product Development</h3>
+              <div class="timeline-org">Visa Inc.</div>
+              <ul class="timeline-bullets">
+                <li>Built a pub-sub big-data platform (Kafka, ActiveMQ, MySQL, RocksDB) powering Offers Platform and Transaction Alerts at ~400M daily transactions.</li>
+                <li>Devised a distributed Apache Flume log-collection pipeline processing 40k logs/sec, and designed observability with OpenTSDB, Grafana, and Bosun Alerting.</li>
+                <li>Pioneered transaction gamification and patented moonshot concepts in AR engagement, traffic prediction, and real-time transportation demand forecasting.</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="timeline-row">
+            <div class="timeline-date">
+              May – Aug 2017
+              <span class="timeline-loc">Remote &middot; Open Source</span>
+            </div>
+            <div>
+              <h3 class="timeline-role">Google Summer of Code Developer</h3>
+              <div class="timeline-org">STE||AR Group &middot; HPXCL</div>
+              <ul class="timeline-bullets">
+                <li>Extended HPXCL with event-based asynchronous CUDA/OpenCL integration, single-stream transfer paths, Mandelbrot examples, and DGEMM/SMVP GPU benchmarks.</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <!-- Education -->
+        <div class="edu-grid reveal">
+          <div class="edu-item">
+            <h3 class="edu-school">Columbia University</h3>
+            <p class="edu-degree">M.S. in Computer Science — Machine Learning Track</p>
+            <p class="edu-meta">Sep 2019 – Dec 2020 &middot; New York, NY &middot; GPA 4.07 / 4.0</p>
+          </div>
+          <div class="edu-item">
+            <h3 class="edu-school">Nanyang Technological University</h3>
+            <p class="edu-degree">B.Eng. in Computer Science, Minor in Entrepreneurship</p>
+            <p class="edu-meta">Aug 2013 – Jun 2017 &middot; Singapore &middot; First Class Hons. (4.52 / 5.0)</p>
+          </div>
+        </div>
+
+        <!-- Core Capabilities -->
+        <div class="stack-grid reveal">
+          <div class="stack-group">
+            <h4>AI &amp; Generative Systems</h4>
+            <p>PyTorch, RAG, Multi-Agent Workflows, Neuro-Symbolic AI, LLM Fine-Tuning (trl), LangChain, LangSmith, Red-Teaming &amp; Evaluation, MCP</p>
+          </div>
+          <div class="stack-group">
+            <h4>Data &amp; High-Performance</h4>
+            <p>Apache Spark, Kafka, ActiveMQ, Distributed Pipelines, CUDA, OpenCL, HPX (C++), SciPy, NumPy, Pandas, scikit-learn</p>
+          </div>
+          <div class="stack-group">
+            <h4>Infrastructure &amp; Languages</h4>
+            <p>Python, AWS, Databricks, Docker, REST APIs, Redis, PostgreSQL, MySQL, RocksDB, Git, Observability (Grafana, OpenTSDB)</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Patents -->
+    <section class="band band-subtle" id="patents">
+      <div class="container">
+        <div class="section-header reveal">
+          <p class="section-eyebrow">Intellectual Property</p>
+          <h2 class="section-title">Patents.</h2>
+          <p class="section-lead">
+            Seven granted U.S. patents and two pending applications across legal NLP, real-time traffic modeling, mobility forecasting, and augmented reality.
+          </p>
+        </div>
+
+        <div class="filter-bar" id="patent-filters" role="group" aria-label="Filter patents by status">
+          <div class="filter-tabs">
+            <button type="button" class="filter-tab is-active" data-filter="all" aria-pressed="true">All</button>
+            <button type="button" class="filter-tab" data-filter="granted" aria-pressed="false">Granted (7)</button>
+            <button type="button" class="filter-tab" data-filter="pending" aria-pressed="false">Pending (2)</button>
+          </div>
+          <span class="filter-count" id="patent-count">9 filings</span>
+        </div>
+
+        <div class="patent-table">
+          <div class="patent-row" data-category="granted">
+            <div class="patent-num">US 12,333,835<span class="patent-assignee">Bloomberg L.P.</span></div>
+            <div>
+              <h3 class="patent-title">Method and apparatus for document analysis and outcome determination</h3>
+              <p class="patent-desc">BiLSTM-Attention-CRF architecture with multi-headed output layer for court docket outcome and settlement classification.</p>
+            </div>
+            <div class="patent-right">
+              <span class="status-badge status-granted">Granted</span>
+              <span class="patent-date">Jun 2025</span>
+            </div>
+          </div>
+
+          <div class="patent-row" data-category="pending">
+            <div class="patent-num">US 2024/0370952<span class="patent-assignee">Bloomberg Finance L.P.</span></div>
+            <div>
+              <h3 class="patent-title">Motion and order linking</h3>
+              <p class="patent-desc">Hybrid database-link, rule-based, and transformer system linking court motion filings to corresponding rulings.</p>
+            </div>
+            <div class="patent-right">
+              <span class="status-badge status-pending">Pending</span>
+              <span class="patent-date">Nov 2024</span>
+            </div>
+          </div>
+
+          <div class="patent-row" data-category="pending">
+            <div class="patent-num">US 2024/0370783<span class="patent-assignee">Bloomberg Finance L.P.</span></div>
+            <div>
+              <h3 class="patent-title">Legal case outcome prediction</h3>
+              <p class="patent-desc">Sequence-based outcome prediction over linked docket events comparing case procedural trajectories.</p>
+            </div>
+            <div class="patent-right">
+              <span class="status-badge status-pending">Pending</span>
+              <span class="patent-date">Nov 2024</span>
+            </div>
+          </div>
+
+          <div class="patent-row" data-category="granted">
+            <div class="patent-num">US 11,769,068<span class="patent-assignee">Visa</span></div>
+            <div>
+              <h3 class="patent-title">Real-time predictions for vehicle transportation requests using machine learning</h3>
+              <p class="patent-desc">Continuation patent for low-latency ML forecasting of vehicle transportation demand.</p>
+            </div>
+            <div class="patent-right">
+              <span class="status-badge status-granted">Granted</span>
+              <span class="patent-date">Sep 2023</span>
+            </div>
+          </div>
+
+          <div class="patent-row" data-category="granted">
+            <div class="patent-num">US 11,747,157<span class="patent-assignee">Visa</span></div>
+            <div>
+              <h3 class="patent-title">Machine-learning-based traffic prediction</h3>
+              <p class="patent-desc">Aggregating transaction streams and consumer transportation classification to estimate congestion and reroute navigation.</p>
+            </div>
+            <div class="patent-right">
+              <span class="status-badge status-granted">Granted</span>
+              <span class="patent-date">Sep 2023</span>
+            </div>
+          </div>
+
+          <div class="patent-row" data-category="granted">
+            <div class="patent-num">US 11,481,645<span class="patent-assignee">Visa</span></div>
+            <div>
+              <h3 class="patent-title">Real-time predictions for vehicle transportation requests using machine learning</h3>
+              <p class="patent-desc">Core system and method for predicting transportation request spikes using streaming signals.</p>
+            </div>
+            <div class="patent-right">
+              <span class="status-badge status-granted">Granted</span>
+              <span class="patent-date">Oct 2022</span>
+            </div>
+          </div>
+
+          <div class="patent-row" data-category="granted">
+            <div class="patent-num">US 11,237,013<span class="patent-assignee">Visa</span></div>
+            <div>
+              <h3 class="patent-title">Machine-learning-based traffic prediction</h3>
+              <p class="patent-desc">Geographic node traffic intensity estimation derived from historic and real-time transaction messaging.</p>
+            </div>
+            <div class="patent-right">
+              <span class="status-badge status-granted">Granted</span>
+              <span class="patent-date">Feb 2022</span>
+            </div>
+          </div>
+
+          <div class="patent-row" data-category="granted">
+            <div class="patent-num">US 10,861,034<span class="patent-assignee">Visa</span></div>
+            <div>
+              <h3 class="patent-title">Augmented reality based gamification for location-based man-machine interactions</h3>
+              <p class="patent-desc">Geofenced AR gameplay generation using merchant interior capture and reward APIs.</p>
+            </div>
+            <div class="patent-right">
+              <span class="status-badge status-granted">Granted</span>
+              <span class="patent-date">Dec 2020</span>
+            </div>
+          </div>
+
+          <div class="patent-row" data-category="granted">
+            <div class="patent-num">US 10,473,478<span class="patent-assignee">Visa</span></div>
+            <div>
+              <h3 class="patent-title">Machine-learning-based traffic prediction</h3>
+              <p class="patent-desc">Foundational patent converting transaction-derived mobility signals into proactive navigation alerts.</p>
+            </div>
+            <div class="patent-right">
+              <span class="status-badge status-granted">Granted</span>
+              <span class="patent-date">Nov 2019</span>
+            </div>
+          </div>
+        </div>
+
+        <p style="margin-top: 24px; text-align: right;">
+          <a href="https://patents.justia.com/inventor/madhavan-seshadri" target="_blank" rel="noopener" class="link-chevron">Full record on Justia Patents</a>
+        </p>
+      </div>
+    </section>
+
+    <!-- Open Source, Talks & Archive -->
+    <section class="band" id="open-source">
+      <div class="container">
+        <div class="section-header reveal">
+          <p class="section-eyebrow">Community &amp; Code</p>
+          <h2 class="section-title">Open source &amp; talks.</h2>
+          <p class="section-lead">
+            Early systems and deep learning projects, GPU runtime contributions, and archived engineering notes.
+          </p>
+        </div>
+
+        <div class="oss-grid reveal">
+          <a class="oss-card" href="https://www.youtube.com/watch?v=aRz19P_gbMI" target="_blank" rel="noopener">
+            <div>
+              <div class="oss-card-eyebrow">Talk &middot; FOSSASIA 2018</div>
+              <h3>Asynchronous Integration of GPU Computing with HPX Task Processing</h3>
+              <p>Deep dive into overlapping CUDA kernels and host-device transfers seamlessly inside HPX’s asynchronous execution graph.</p>
+            </div>
+            <div class="oss-card-foot">
+              <span>YouTube &middot; Singapore</span>
+              <span class="link-chevron">Watch</span>
+            </div>
+          </a>
+
+          <a class="oss-card" href="https://github.com/STEllAR-GROUP/hpxcl" target="_blank" rel="noopener">
+            <div>
+              <div class="oss-card-eyebrow">Open Source &middot; GSoC 2017</div>
+              <h3>STEllAR-GROUP / hpxcl</h3>
+              <p>Distributed CUDA and OpenCL extension for the HPX C++ runtime, adding event-based profiling, single-stream transfers, and benchmarks.</p>
+            </div>
+            <div class="oss-card-foot">
+              <span>C++ &middot; CUDA &middot; OpenCL</span>
+              <span class="link-chevron">Repository</span>
+            </div>
+          </a>
+
+          <a class="oss-card" href="https://github.com/MADHAVAN001/cuda-floyd-warshall" target="_blank" rel="noopener">
+            <div>
+              <div class="oss-card-eyebrow">Repository</div>
+              <h3>cuda-floyd-warshall</h3>
+              <p>GPU-accelerated CUDA implementation of the Floyd-Warshall all-pairs shortest-path algorithm with custom kernel optimization.</p>
+            </div>
+            <div class="oss-card-foot">
+              <span>CUDA</span>
+              <span class="link-chevron">View code</span>
+            </div>
+          </a>
+
+          <a class="oss-card" href="https://github.com/MADHAVAN001/image-captioning-approaches" target="_blank" rel="noopener">
+            <div>
+              <div class="oss-card-eyebrow">Repository &amp; Paper</div>
+              <h3>image-captioning-approaches</h3>
+              <p>Modular benchmark comparing inject, merge, and multimodal object-detection architectures on 100k Conceptual Captions images.</p>
+            </div>
+            <div class="oss-card-foot">
+              <span>Python &middot; Jupyter</span>
+              <span class="link-chevron">View code</span>
+            </div>
+          </a>
+        </div>
+
+        <div class="archive-row reveal">
+          <div>
+            <h3>Google Summer of Code 2017 Journal</h3>
+            <p>Eight preserved engineering logs covering Rostam HPC setup, CUDA events, Mandelbrot parallelism, and final HPXCL evaluations.</p>
+          </div>
+          <a href="writing/index.html" class="btn-secondary">Browse archive</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="band band-subtle contact-band" id="contact">
+      <div class="container">
+        <div class="reveal">
+          <p class="section-eyebrow">Contact</p>
+          <h2 class="contact-title">Let’s build something consequential.</h2>
+          <p class="contact-sub">
+            Always glad to connect on applied AI leadership, research collaborations, speaking, and advisory conversations.
+          </p>
+          <div class="contact-actions">
+            <a href="mailto:mseshadri7@gmail.com" class="btn-primary">Email Madhavan</a>
+            <button type="button" class="btn-secondary" id="copy-email-btn" data-email="mseshadri7@gmail.com">Copy Email</button>
+          </div>
+
+          <div class="social-strip">
+            <a href="https://www.linkedin.com/in/madhavan-seshadri" target="_blank" rel="noopener">LinkedIn</a>
+            <a href="https://github.com/MADHAVAN001" target="_blank" rel="noopener">GitHub</a>
+            <a href="https://scholar.google.com/citations?user=eEucBdcAAAAJ&amp;hl=en" target="_blank" rel="noopener">Google Scholar</a>
+            <a href="https://www.alphaxiv.org/@madhavan-seshadri" target="_blank" rel="noopener">alphaXiv</a>
+            <a href="https://patents.justia.com/inventor/madhavan-seshadri" target="_blank" rel="noopener">Justia Patents</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>&copy; 2026 Madhavan Seshadri &middot; New York, NY</span>
+      <div class="footer-links">
+        <a href="#top">Back to top</a>
+        <a href="writing/index.html">Writing Archive</a>
+      </div>
+    </div>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
