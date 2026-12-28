@@ -76,8 +76,7 @@ Madhavan Seshadri is an Engineering Manager in Machine Learning at Bloomberg in 
 ## Speaking
 
 - Chicago Bar Association, AI 2035 (May 2026)
-- Panel: AI and Legal Research: Practical Adoption, Guardrails, and the Future of Legal Work
-- Demonstration: Practical Use of Generative AI in Discovery
+- Speaker, Bloomberg Law session: Trust, Verify, and Ground: Evaluating AI Solutions for Ethical Legal Practice
 
 ## Recognition
 
